@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe | Guy Smolsky</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style/projectOneStyle.css">
+    <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Tic Tac Toe</h1>
+            <p class="subtitle">A classic game by Guy Smolsky</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="game-info">
+            <div class="player-info">
+                <div id="player-x" class="player active">
+                    <div class="player-symbol">X</div>
+                    <div class="player-name">Player 1</div>
+                    <div class="player-score">0</div>
+                </div>
+                <div id="player-o" class="player">
+                    <div class="player-symbol">O</div>
+                    <div class="player-name">Player 2</div>
+                    <div class="player-score">0</div>
+                </div>
+            </div>
+            <div class="status" id="status">Player X's turn</div>
+        </div>
+
+        <div class="game-board" id="board">
+            <div class="cell" data-cell-index="0"></div>
+            <div class="cell" data-cell-index="1"></div>
+            <div class="cell" data-cell-index="2"></div>
+            <div class="cell" data-cell-index="3"></div>
+            <div class="cell" data-cell-index="4"></div>
+            <div class="cell" data-cell-index="5"></div>
+            <div class="cell" data-cell-index="6"></div>
+            <div class="cell" data-cell-index="7"></div>
+            <div class="cell" data-cell-index="8"></div>
+        </div>
+
+        <div class="game-controls">
+            <button id="reset-game" class="btn btn-primary">Reset Game</button>
+            <button id="reset-score" class="btn btn-secondary">Reset Score</button>
+        </div>
+
+        <div class="settings">
+            <button id="settings-toggle" class="btn-icon">
+                <i class="fas fa-cog"></i>
+            </button>
+            <div class="settings-panel" id="settings-panel">
+                <h3>Game Settings</h3>
+                <div class="setting-group">
+                    <label for="player1-name">Player 1 Name (X):</label>
+                    <input type="text" id="player1-name" value="Player 1">
+                </div>
+                <div class="setting-group">
+                    <label for="player2-name">Player 2 Name (O):</label>
+                    <input type="text" id="player2-name" value="Player 2">
+                </div>
+                <div class="setting-group">
+                    <label for="ai-opponent">Play against AI:</label>
+                    <input type="checkbox" id="ai-opponent">
+                </div>
+                <div class="setting-group">
+                    <label for="ai-difficulty">AI Difficulty:</label>
+                    <select id="ai-difficulty" disabled>
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+                <button id="apply-settings" class="btn btn-primary">Apply</button>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" id="win-modal">
+        <div class="modal-content">
+            <h2 id="winner-message">Player X Wins!</h2>
+            <div class="win-animation">
+                <div class="trophy">🏆</div>
+            </div>
+            <button id="new-game-btn" class="btn btn-primary">New Game</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Guy Smolsky. All rights reserved.</p>
+        </div>
+        </div>
+    </footer>
+
+    <script src="./script/projectOneScript.js"></script>
+</body>
+
+</html>
